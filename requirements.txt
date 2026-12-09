@@ -1,0 +1,19 @@
+# HelicAI - pinned environment
+#
+# The versions below are the ones the released models were produced with:
+#   * the .keras model packages record keras_version 3.13.2 (saved 2026-09-30)
+#   * the joblib scalers and the applicability-domain object were written by
+#     scikit-learn 1.6.1 and will warn, or fail to load, on a different minor
+#     version
+# Keep them pinned: the README notes that the genetic algorithm's trajectory
+# depends on the TensorFlow build, so an unpinned environment cannot reproduce
+# the design subcases of ESI Table S19.
+
+keras==3.13.2
+scikit-learn==1.6.1
+tensorflow==2.21.0          
+numpy>=1.26,<3
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.8
+joblib>=1.3
